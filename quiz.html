@@ -1,0 +1,303 @@
+<!-- =========================
+        quiz.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f7fc;
+    text-align:center;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    color:#333;
+}
+
+.subject-btn{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#007bff;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.subject-btn:hover{
+    background:#0056b3;
+}
+
+.quiz{
+    display:none;
+    background:white;
+    max-width:800px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.quiz-image{
+    width:250px;
+    max-width:90%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.question{
+    margin:15px 0;
+    padding:15px;
+    background:#f8f9fa;
+    border-radius:10px;
+}
+
+.question p{
+    font-weight:bold;
+}
+
+.option-btn{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:8px;
+    background:#28a745;
+    color:white;
+    cursor:pointer;
+}
+
+.option-btn:hover{
+    background:#218838;
+}
+
+#scoreBox{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#ff6600;
+}
+</style>
+</head>
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="videos.html">Video Lessons</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h1>📚 Learning Quiz App</h1>
+
+<button class="subject-btn" onclick="showQuiz('hindi')">📚 Hindi Quiz</button>
+<button class="subject-btn" onclick="showQuiz('english')">📖 English Quiz</button>
+<button class="subject-btn" onclick="showQuiz('maths')">➗ Maths Quiz</button>
+
+<div id="scoreBox">
+⭐ Score: <span id="score">0</span>
+</div>
+
+<!-- Hindi Quiz -->
+<div id="hindi" class="quiz">
+<img src="hindi_quiz.jpg" class="quiz-image">
+<h2>📚 Hindi Quiz - संज्ञा</h2>
+
+<div class="question">
+<p>1. संज्ञा किसे कहते हैं?</p>
+<button class="option-btn" onclick="check(this,true)">व्यक्ति, वस्तु, स्थान के नाम</button>
+<button class="option-btn" onclick="check(this,false)">क्रिया</button>
+</div>
+
+<div class="question">
+<p>2. राम कौन-सी संज्ञा है?</p>
+<button class="option-btn" onclick="check(this,true)">व्यक्तिवाचक</button>
+<button class="option-btn" onclick="check(this,false)">भाववाचक</button>
+</div>
+
+<div class="question">
+<p>3. विद्यालय क्या है?</p>
+<button class="option-btn" onclick="check(this,true)">जातिवाचक</button>
+<button class="option-btn" onclick="check(this,false)">क्रिया</button>
+</div>
+
+<div class="question">
+<p>4. ईमानदारी कौन-सी संज्ञा है?</p>
+<button class="option-btn" onclick="check(this,true)">भाववाचक</button>
+<button class="option-btn" onclick="check(this,false)">व्यक्तिवाचक</button>
+</div>
+
+<div class="question">
+<p>5. दिल्ली कौन-सी संज्ञा है?</p>
+<button class="option-btn" onclick="check(this,true)">व्यक्तिवाचक</button>
+<button class="option-btn" onclick="check(this,false)">जातिवाचक</button>
+</div>
+
+<div class="question">
+<p>6. लड़का क्या है?</p>
+<button class="option-btn" onclick="check(this,true)">जातिवाचक</button>
+<button class="option-btn" onclick="check(this,false)">भाववाचक</button>
+</div>
+
+<div class="question">
+<p>7. खुशी कौन-सी संज्ञा है?</p>
+<button class="option-btn" onclick="check(this,true)">भाववाचक</button>
+<button class="option-btn" onclick="check(this,false)">जातिवाचक</button>
+</div>
+</div>
+
+<!-- English Quiz -->
+<div id="english" class="quiz">
+<img src="english_quiz.jpg" class="quiz-image">
+<h2>📖 English Quiz - Noun</h2>
+
+<div class="question">
+<p>1. What is a Noun?</p>
+<button class="option-btn" onclick="check(this,true)">Name of person, place or thing</button>
+<button class="option-btn" onclick="check(this,false)">Action word</button>
+</div>
+
+<div class="question">
+<p>2. Which is a Noun?</p>
+<button class="option-btn" onclick="check(this,true)">Boy</button>
+<button class="option-btn" onclick="check(this,false)">Run</button>
+</div>
+
+<div class="question">
+<p>3. Delhi is a:</p>
+<button class="option-btn" onclick="check(this,true)">Proper Noun</button>
+<button class="option-btn" onclick="check(this,false)">Common Noun</button>
+</div>
+
+<div class="question">
+<p>4. School is a:</p>
+<button class="option-btn" onclick="check(this,true)">Noun</button>
+<button class="option-btn" onclick="check(this,false)">Verb</button>
+</div>
+
+<div class="question">
+<p>5. Which is a Common Noun?</p>
+<button class="option-btn" onclick="check(this,true)">City</button>
+<button class="option-btn" onclick="check(this,false)">India</button>
+</div>
+
+<div class="question">
+<p>6. Which is a Proper Noun?</p>
+<button class="option-btn" onclick="check(this,true)">Ravi</button>
+<button class="option-btn" onclick="check(this,false)">Boy</button>
+</div>
+
+<div class="question">
+<p>7. Apple is:</p>
+<button class="option-btn" onclick="check(this,true)">Noun</button>
+<button class="option-btn" onclick="check(this,false)">Verb</button>
+</div>
+</div>
+
+<!-- Maths Quiz -->
+<div id="maths" class="quiz">
+<img src="maths_quiz.jpg" class="quiz-image">
+<h2>➗ Maths Quiz - Addition</h2>
+
+<div class="question">
+<p>1. 5 + 3 = ?</p>
+<button class="option-btn" onclick="check(this,true)">8</button>
+<button class="option-btn" onclick="check(this,false)">9</button>
+</div>
+
+<div class="question">
+<p>2. 10 + 15 = ?</p>
+<button class="option-btn" onclick="check(this,true)">25</button>
+<button class="option-btn" onclick="check(this,false)">20</button>
+</div>
+
+<div class="question">
+<p>3. 25 + 20 = ?</p>
+<button class="option-btn" onclick="check(this,true)">45</button>
+<button class="option-btn" onclick="check(this,false)">40</button>
+</div>
+
+<div class="question">
+<p>4. 50 + 30 = ?</p>
+<button class="option-btn" onclick="check(this,true)">80</button>
+<button class="option-btn" onclick="check(this,false)">70</button>
+</div>
+
+<div class="question">
+<p>5. 100 + 50 = ?</p>
+<button class="option-btn" onclick="check(this,true)">150</button>
+<button class="option-btn" onclick="check(this,false)">140</button>
+</div>
+
+<div class="question">
+<p>6. 75 + 25 = ?</p>
+<button class="option-btn" onclick="check(this,true)">100</button>
+<button class="option-btn" onclick="check(this,false)">90</button>
+</div>
+
+<div class="question">
+<p>7. 200 + 100 = ?</p>
+<button class="option-btn" onclick="check(this,true)">300</button>
+<button class="option-btn" onclick="check(this,false)">250</button>
+</div>
+</div>
+
+<script>
+let score = 0;
+
+function showQuiz(subject){
+    document.querySelectorAll('.quiz').forEach(q=>{
+        q.style.display='none';
+    });
+    document.getElementById(subject).style.display='block';
+}
+
+function check(button, correct){
+    if(button.disabled) return;
+
+    if(correct){
+        score++;
+        document.getElementById("score").innerText = score;
+        alert("✅ Correct Answer");
+    }else{
+        alert("❌ Wrong Answer");
+    }
+
+    button.disabled = true;
+}
+</script>
+<button class="glow-btn"✨ onclick="window.location.href='videos.html'">
+    Start videos lesson </button>
+
+<style>
+.glow-btn{
+    background:#00b894;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    box-shadow:0 0 10px #00b894;
+    transition:0.3s;
+}
+
+.glow-btn:hover{
+    box-shadow:0 0 20px #00b894,
+               0 0 40px #00b894;
+}
+</style>
+
+
+
+</body>
+</html>
+</head>

@@ -1,0 +1,166 @@
+/* =========================
+        style.css
+========================= */
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f9ff;
+}
+
+header{
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    width:400px;
+}
+
+.hero-text h2{
+    font-size:40px;
+    color:#333;
+}
+
+.hero-text button{
+    background:orange;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.hero-image img{
+    width:250px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    text-align:center;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 10px gray;
+}
+
+.card img{
+    width:100px;
+}
+
+.subject-container{
+    display:flex;
+    gap:20px;
+    padding:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.subject-card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+}
+
+.quiz-box{
+    padding:30px;
+}
+
+.quiz-box button{
+    display:block;
+    margin:10px;
+    padding:10px 20px;
+    background:#4facfe;
+    border:none;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.video-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:30px;
+}
+
+.video-card{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 10px gray;
+}
+
+.about-box,
+.contact-box{
+    width:80%;
+    margin:auto;
+    padding:30px;
+    background:white;
+    margin-top:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px gray;
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    margin:10px 0;
+    padding:12px;
+}
+
+.contact-box button{
+    background:green;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
